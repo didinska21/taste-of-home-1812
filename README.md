@@ -8,3 +8,8 @@ One home recipe line: a named dish and the single trick that makes
 it taste like home.
 
 `main.py` writes the line to `/output/entry.txt`.
+
+The dish: miso-honey lacquered chicken thighs, sizzling, edges
+charred like candy. The trick: broil the last two minutes and
+claim the black bits were intentional — everyone fights over
+them anyway. 184 characters, one pan, no apologies.
